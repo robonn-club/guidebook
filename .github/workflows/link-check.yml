@@ -1,7 +1,8 @@
 name: Weekly Link Check
 
 # This guidebook is a directory of links, so link rot is the main failure mode.
-# Runs weekly and opens an issue when something goes dead.
+# Runs weekly and keeps one issue open while something is dead: updated each
+# week, closed once every link works again.
 on:
   schedule:
     - cron: '0 6 * * 1'
@@ -15,7 +16,7 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: lycheeverse/lychee-action@v2
         id: lychee
         with:
@@ -25,10 +26,26 @@ jobs:
             --accept 200,206,429
             'docs/**/*.md' 'examples/*.md' 'README.md'
           fail: false
-      - name: Open an issue on failure
+      - name: Find the open link report
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --label broken-link --state open --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+      - name: Open or update the link report
         if: steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@v5
+        uses: peter-evans/create-issue-from-file@v6
         with:
           title: Dead links found in the guidebook
           content-filepath: ./lychee/out.md
           labels: broken-link
+          issue-number: ${{ steps.open.outputs.number }}
+      - name: Close the link reports once every link works
+        if: steps.lychee.outputs.exit_code == 0 && steps.open.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for number in $(gh issue list --label broken-link --state open --json number --jq '.[].number'); do
+            gh issue close "$number" --comment "Every link works again as of run $GITHUB_RUN_ID."
+          done
