@@ -1,6 +1,6 @@
 # Mobile Robotics Guidebook
 
-A graduate-level reference for mobile robotics — covering the probabilistic and algorithmic foundations taught at Universität Bonn, made accessible to anyone.
+The probabilistic and algorithmic foundations of mobile robotics, as Universität Bonn teaches them at graduate level, explained so that anyone can follow.
 Maintained by [Robonn](https://robonn.de), the Robotics Club at Universität Bonn.
 
 [New here? Start Here](start-here/index.md){ .md-button .md-button--primary }
@@ -10,10 +10,9 @@ Maintained by [Robonn](https://robonn.de), the Robotics Club at Universität Bon
 
 <p style="font-size:1.5rem; font-weight:700; font-family:'Outfit',sans-serif; letter-spacing:-0.02em; margin:1.5rem 0 0.5rem 0;">Start Here: "Where am I?" in four lessons</p>
 
-Learn the idea at the heart of mobile robotics, how a robot stays aware of where it is when
-wheels slip and sensors lie, by building it. Each lesson has an interactive demo or
-figures to study, a small calculation to do by hand, and a short tested Python program.
-No robotics background needed.
+Build the idea at the heart of mobile robotics: how a robot keeps track of where it is when
+wheels slip and sensors lie. Each lesson has an interactive demo or figures to study, a small
+calculation to do by hand, and a short tested Python program. You need no robotics background.
 
 <div class="grid cards" markdown>
 

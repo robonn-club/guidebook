@@ -1,6 +1,6 @@
 # Contributing to the Mobile Robotics Guidebook
 
-This guidebook is maintained by [Robonn](https://robonn.de) — the Robotics Club at Universität Bonn — and is open to contributions from anyone, inside or outside the university.
+[Robonn](https://robonn.de), the Robotics Club at Universität Bonn, maintains this guidebook, and anyone may contribute, inside the university or outside it.
 
 ---
 
@@ -29,7 +29,7 @@ Check open issues for `help wanted` or `good first contribution` labels, or open
 
 - Work inside the relevant course folder under `docs/courses/`.
 - Every resource you add **must be a working link**. An entry without a URL is not useful
-  to a reader — it just makes them go and search for it themselves.
+  to a reader — it sends them off to search for it themselves.
 - Point to the exact location: chapter and page range for a book, the specific lecture for
   a series. "See Probabilistic Robotics" is not a pointer; "Probabilistic Robotics, Ch. 3,
   pp. 40–81" is.

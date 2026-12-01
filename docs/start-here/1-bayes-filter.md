@@ -6,7 +6,7 @@
 > system.
 
 !!! info "Lesson 1 of 4 · about 45 minutes"
-    **You need:** basic Python. No probability background; it is introduced as you go.<br>
+    **You need:** basic Python. No probability background: the lesson introduces it as you go.<br>
     **You will be able to:** represent what a robot believes as probabilities, update that
     belief from motion and sensor readings, and say how sure the robot should be.
 

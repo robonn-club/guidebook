@@ -1,6 +1,6 @@
 # State Estimation
 
-> Estimating what cannot be directly measured — a robot's pose, velocity, or map — by recursively fusing motion predictions with sensor observations under uncertainty.
+> A robot cannot measure its pose, velocity or map directly. It estimates them, step after step, by fusing what its motion predicts with what its sensors observe.
 
 !!! info "At Bonn — MA-MORO-M01 and MA-MORO-M02"
 
@@ -42,7 +42,7 @@
 - Linearization by first-order Taylor expansion — Jacobians F and H replace A and C
 - Same predict-update structure as KF; Jacobians recomputed at each step
 - Works well when nonlinearity is mild; diverges when linearization error is large
-- The most widely used filter in robotics — EKF-SLAM, EKF localization, INS/GNSS fusion
+- Used throughout robotics: EKF-SLAM, EKF localization, INS/GNSS fusion
 
 **Unscented Kalman Filter (UKF)**
 - Sigma point approach — propagate a small set of carefully chosen points through the nonlinear function

@@ -54,7 +54,7 @@
 ## Videos
 
 - **[Mobile Sensing and Robotics 1 — course page](https://www.ipb.uni-bonn.de/msr1-2021/index.html)** — Cyrill Stachniss (Uni Bonn) — lecture recordings alongside the Python programming exercises that accompany the mobile robotics series
-- **[Neural Networks: Zero to Hero](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)** — Andrej Karpathy — not robotics, but the best demonstration of writing numerical Python that you actually understand line by line
+- **[Neural Networks: Zero to Hero](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)** — Andrej Karpathy — not robotics, but it writes numerical Python from scratch and explains every line
 
 ---
 

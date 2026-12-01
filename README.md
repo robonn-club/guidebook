@@ -1,31 +1,27 @@
 # Mobile Robotics Guidebook
 
-A practitioner-focused guide to mobile robotics, maintained by [Robonn](https://robonn.de) — the Robotics Club at Universität Bonn.
+Learn mobile robotics by doing it: hands-on lessons, runnable examples and a guided path through
+courses and books, from probability to SLAM. Written by students of [Robonn](https://robonn.de), the
+robotics club at Universität Bonn.
 
-**[Website](https://robonn-club.github.io/guidebook)**
+## [Open the guidebook →](https://robonn-club.github.io/guidebook/)
 
-## New to mobile robotics?
-
-Start with the **[Start Here](https://robonn-club.github.io/guidebook/start-here/)** path: four
-hands-on lessons that take you from "a robot in a hallway" to particle-filter localization, with
-interactive demos and short Python programs in [`examples/`](examples/).
+New to the field? **[Start Here](https://robonn-club.github.io/guidebook/start-here/)** takes you in
+four lessons from a robot in a hallway to particle-filter localization. Each lesson runs as a short
+Python program:
 
 ```bash
 pip install -r examples/requirements.txt
 python examples/bayes_filter_1d.py
 ```
 
-## Topics
-
-Math & Probability · Coding · Sensor & Motion Models · State Estimation · Localization · Mapping · Control & Planning · Computer Vision · Inertial Navigation · GNSS · SLAM · Machine Learning
+**[Courses](https://robonn-club.github.io/guidebook/courses/):** Math & Probability · Coding ·
+Sensor & Motion Models · State Estimation · Localization · Mapping · Control & Planning ·
+Computer Vision · Inertial Navigation · GNSS · SLAM · Machine Learning
 
 ## Contribute
 
-See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). All contributions are published under [CC BY 4.0](LICENSE).
-
-## Contributors
-
-This guide is written by the community. We'd love to see your face below: just
-[open a Pull Request](docs/CONTRIBUTING.md).
+Fix a link, add a resource or write a lesson: see [CONTRIBUTING](docs/CONTRIBUTING.md). Everything is
+published under [CC BY 4.0](LICENSE), and every contributor appears here:
 
 [![Contributors](https://contrib.rocks/image?repo=robonn-club/guidebook)](https://github.com/robonn-club/guidebook/graphs/contributors)

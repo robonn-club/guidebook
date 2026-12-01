@@ -1,6 +1,6 @@
 # Inertial Navigation Systems (INS)
 
-> Estimating position, velocity, and attitude from accelerometers and gyroscopes alone — self-contained navigation that works anywhere but drifts over time.
+> From accelerometers and gyroscopes alone, a robot works out its position, velocity, and attitude: navigation that works anywhere, but drifts over time.
 
 !!! info "At Bonn — MA-MORO-M02"
 

@@ -17,7 +17,7 @@ answering three questions while it moves:
 | **What does the world around me look like?** | Mapping | [Mapping](../courses/6_mapping/README.md), [SLAM](../courses/7_slam/README.md) |
 | **How do I get where I want to go?** | Planning and control | [Control & Planning](../courses/11_control_and_planning/README.md) |
 
-None of these can be answered with certainty. Wheels slip, so the robot never moves exactly
+The robot can answer none of them with certainty. Wheels slip, so the robot never moves exactly
 as commanded. Sensors are noisy, sometimes wrong, and never see everything. Mobile robotics
 is mostly about acting sensibly anyway, and the tool for that is probability.
 

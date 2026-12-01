@@ -1,6 +1,6 @@
 # Mapping
 
-> Building a representation of the environment from sensor data — assuming the robot's poses are known.
+> The robot builds a map of its surroundings from sensor data, assuming it knows where it was at every moment.
 
 !!! info "At Bonn — MA-MORO-M01 and MA-MORO-M05"
 
@@ -48,7 +48,7 @@
 
 ## Videos
 
-- **[Occupancy Grid Maps](https://www.youtube.com/watch?v=v-Rm9TUG9LA)** — Cyrill Stachniss — derives the log-odds update from Bayes' rule; the clearest treatment available
+- **[Occupancy Grid Maps](https://www.youtube.com/watch?v=v-Rm9TUG9LA)** — Cyrill Stachniss — derives the log-odds update from Bayes' rule, step by step
 - **[Occupancy Grid — 5 Minutes with Cyrill](https://www.youtube.com/watch?v=8ckhPViqneg)** — the idea in five minutes before the full derivation
 - **[Point Cloud Alignment using ICP](https://www.youtube.com/watch?v=djnd502836w)** — Cyrill Stachniss — how the scans that build a 3D map get registered to each other
 

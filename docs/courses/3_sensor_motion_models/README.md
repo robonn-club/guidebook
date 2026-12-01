@@ -44,5 +44,5 @@
 
 ## Book / Article Resources
 
-- **[Probabilistic Robotics](https://mitpress.mit.edu/9780262201629/probabilistic-robotics/)** — Thrun, Burgard, Fox (2005) — Chapter 5: *Robot Motion* and Chapter 6: *Robot Perception*. These two chapters are the definitive reference; everything on this page comes from them.
+- **[Probabilistic Robotics](https://mitpress.mit.edu/9780262201629/probabilistic-robotics/)** — Thrun, Burgard, Fox (2005) — Chapter 5: *Robot Motion* and Chapter 6: *Robot Perception*. Everything on this page comes from these two chapters.
 - **[Introduction to Autonomous Mobile Robots](https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/)** — Siegwart, Nourbakhsh, Scaramuzza (2011) — Chapter 4: *Perception*. More hardware-focused treatment of sensor characteristics.

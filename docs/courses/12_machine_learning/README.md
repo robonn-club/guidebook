@@ -1,6 +1,6 @@
 # Machine Learning
 
-> Learning-based methods for robotics — from principled Bayesian regression to deep neural networks for perception and control.
+> Methods that let a robot learn from data, from Bayesian regression to deep neural networks for perception and control.
 
 !!! info "At Bonn — MA-MORO-M06"
 
@@ -76,4 +76,4 @@
 - **[Gaussian Processes for Machine Learning](http://gaussianprocess.org/gpml/)** — Rasmussen & Williams (2006) — free online; the reference for everything GP; chapters 2–5 cover everything listed here
 - **[Deep Learning](https://www.deeplearningbook.org/)** — Goodfellow, Bengio, Courville (2016) — free online; Part II (chapters 6–12) covers feedforward networks, CNNs, and optimization
 - **[Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html)** — Sutton & Barto (2nd ed., 2018) — free online; the standard RL reference; chapters 3–6 for value methods, 13 for policy gradients
-- **[Visual Navigation for Mobile Robots: A Survey](https://doi.org/10.1007/s10846-008-9235-4)** — Bonin-Font, Ortiz, Oliver (2008) — pre-deep-learning, but the clearest taxonomy of map-based vs. mapless visual navigation; read it for the problem framing, then the modern papers for the methods
+- **[Visual Navigation for Mobile Robots: A Survey](https://doi.org/10.1007/s10846-008-9235-4)** — Bonin-Font, Ortiz, Oliver (2008) — pre-deep-learning, but it sorts visual navigation into map-based and mapless approaches; read it for that framing, then the modern papers for the methods

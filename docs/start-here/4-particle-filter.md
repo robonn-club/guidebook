@@ -41,7 +41,7 @@ cloud of many particles: where they are dense, the robot is likely to be. The Ba
 steps from Lesson 1 become operations on the cloud:
 
 1. **Predict:** move every particle with the odometry, each with its *own* random draw of
-   the motion noise. The cloud drifts and spreads, just like Lesson 1's shift-and-blur.
+   the motion noise. The cloud drifts and spreads, like Lesson 1's shift-and-blur.
 2. **Weight:** give each particle a weight $w = p(z \mid \text{particle})$, how well it
    explains the reading. This is Lesson 1's correction step.
 3. **Resample:** draw a new cloud from the old one, picking particles in proportion to their
@@ -78,7 +78,7 @@ $$
 --8<-- "particle_filter.py:weight"
 ```
 
-Weights are handled as logarithms. A product of a few Gaussian likelihoods can easily be
+The code handles weights as logarithms. A product of a few Gaussian likelihoods can easily be
 $10^{-300}$, which a 64-bit float rounds to zero. Adding logs and subtracting the largest value
 before `exp` avoids that. It is the same trick as `log-sum-exp` in machine learning.
 

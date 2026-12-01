@@ -1,12 +1,12 @@
 # Computer Vision
 
-> Enabling robots to interpret the visual world — from geometric understanding of cameras to semantic recognition of objects, people, and scenes.
+> How a robot reads what its cameras see: first the geometry of the camera, then the objects, people, and scenes in front of it.
 
 !!! info "At Bonn — MA-MORO-M04"
 
     Examined in **Computer Vision** (`MA-MORO-M04`), 9 CP, 1st semester — one written exam
-    of 120 min (100%). Admission requires the regularly provided exercise sheets, which may
-    be done in pairs, with at least 50% of the points achieved.
+    of 120 min (100%). To be admitted, you hand in the regular exercise sheets (pairs are
+    allowed) and score at least 50% of the points.
 
     This is the same module as `MA-INF 2201` in the Computer Science M.Sc., taught by
     Jürgen Gall — whose course page is linked below.
@@ -75,8 +75,8 @@
 
 ## Book / Article Resources
 
-- **[Computer Vision: Algorithms and Applications](https://szeliski.org/Book/)** — Szeliski (2nd ed., 2022) — free online; the most comprehensive single reference covering classical and modern CV
-- **[Multiple View Geometry in Computer Vision](https://www.robots.ox.ac.uk/~vgg/hzbook/)** — Hartley & Zisserman (2004) — the definitive reference for geometric vision; essential for SfM and stereo
+- **[Computer Vision: Algorithms and Applications](https://szeliski.org/Book/)** — Szeliski (2nd ed., 2022) — free online; classical and modern computer vision in one book
+- **[Multiple View Geometry in Computer Vision](https://www.robots.ox.ac.uk/~vgg/hzbook/)** — Hartley & Zisserman (2004) — covers cameras, epipolar geometry and reconstruction in full; the theory behind SfM and stereo
 - **[An Image is Worth 16x16 Words](https://arxiv.org/abs/2010.11929)** — Dosovitskiy et al. (2020) — the ViT paper; short and readable; marks the shift to transformers in vision
 - **[Mask R-CNN](https://arxiv.org/abs/1703.06870)** — He et al. (2017) — read alongside the Faster R-CNN paper; together they cover the detection and segmentation pipeline
 - **[RAFT: Recurrent All-Pairs Field Transforms for Optical Flow](https://arxiv.org/abs/2003.12039)** — Teed & Deng (2020) — the reference formulation for learned optical flow; clean and widely built upon

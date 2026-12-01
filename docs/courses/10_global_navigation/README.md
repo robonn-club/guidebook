@@ -1,6 +1,6 @@
 # Global Navigation Satellite Systems (GNSS)
 
-> Absolute positioning anywhere on Earth using satellite signals — understanding both the measurement principle and the error sources that limit accuracy.
+> Satellite signals place a receiver anywhere on Earth. This page explains how they measure position, and which errors limit the accuracy.
 
 !!! info "At Bonn — MA-MORO-M02"
 
@@ -70,5 +70,5 @@
 
 - **[GPS Satellite Surveying](https://doi.org/10.1002/9781119018612)** — Leick, Rapoport, Tatarnikov (4th ed., 2015) — deep treatment of carrier phase processing, double differencing, and ambiguity resolution
 - **[ESA Navipedia — GNSS fundamentals](https://gssc.esa.int/navipedia/index.php/GNSS_Basic_Observables)** — free and accurate; the observables and error model pages cover most of this syllabus without a textbook
-- **Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems** — Groves (2nd ed., 2013), Artech House — covers GNSS signal processing, error modeling, and all integration architectures; the most complete single reference
+- **Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems** — Groves (2nd ed., 2013), Artech House — covers GNSS signal processing, error modeling, and every integration architecture in one book
 - **Understanding GPS/GNSS: Principles and Applications** — Kaplan & Hegarty (3rd ed., 2017), Artech House — broader treatment of receiver design and signal processing

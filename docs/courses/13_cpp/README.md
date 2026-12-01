@@ -1,6 +1,6 @@
 # C++
 
-> C++ is where the algorithms from this guidebook run in production — state estimators, scan matchers, and graph optimizers all require the performance and control that Python cannot provide.
+> The algorithms in this guidebook run in production in C++: state estimators, scan matchers, and graph optimizers need speed and control over memory that Python cannot give.
 
 !!! warning "At Bonn — elective, not mandatory"
 
@@ -62,7 +62,7 @@
 
 - **[Eigen documentation](https://eigen.tuxfamily.org/dox/)** — the module guide and the *Getting Started* page; the API docs are comprehensive
 - **[g2o — A General Framework for Graph Optimization](https://github.com/RainerKuemmerle/g2o)** — read [the paper](http://ais.informatik.uni-freiburg.de/publications/papers/kuemmerle11icra.pdf) (Kümmerle et al., 2011) before diving into the code
-- **[GTSAM tutorials](https://gtsam.org/tutorials/intro.html)** — the factor graph introduction is the clearest explanation of graph-based SLAM available
+- **[GTSAM tutorials](https://gtsam.org/tutorials/intro.html)** — the factor graph introduction, by the library's authors, builds graph-based SLAM up from small examples with code
 - **[cppreference.com](https://en.cppreference.com/)** — authoritative reference for the standard library
 - **[ROS2 C++ documentation](https://docs.ros.org/en/jazzy/index.html)** — the rclcpp tutorials; start from *Writing a simple publisher and subscriber*
 - **Effective Modern C++** — Scott Meyers (2014), O'Reilly — items on smart pointers, move semantics, and lambdas are directly applicable

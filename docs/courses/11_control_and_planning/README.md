@@ -59,6 +59,6 @@
 
 ## Book / Article Resources
 
-- **[Planning Algorithms](http://lavalle.pl/planning/)** — LaValle (2006) — free online from the author; the definitive reference for configuration space, PRM, RRT, and all planning variants covered here
+- **[Planning Algorithms](http://lavalle.pl/planning/)** — LaValle (2006) — free online from the author, who introduced RRT; covers configuration space, PRM, RRT, and every planning variant on this page
 - **[Probabilistic Robotics](https://mitpress.mit.edu/9780262201629/probabilistic-robotics/)** — Thrun, Burgard, Fox (2005) — Chapter 5: *Robot Motion*; kinematic models for differential drive and car-like robots
 - **[Introduction to Autonomous Mobile Robots](https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/)** — Siegwart, Nourbakhsh, Scaramuzza (2011) — Chapter 3: *Mobile Robot Kinematics* and Chapter 6: *Navigation*; more accessible than LaValle for the kinematics sections

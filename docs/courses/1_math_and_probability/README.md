@@ -53,7 +53,7 @@
 
 - **[Mobile Sensing and Robotics 1 — Lectures 1–3](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQEn33QDVGJpiZLi-SlL7vA)** — Cyrill Stachniss (Uni Bonn) — probability recap and Bayes filter derivation applied directly to robotics
 - **[Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)** — 3Blue1Brown — 15 short videos; geometric intuition before algebra
-- **[Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM)** — 3Blue1Brown — single video, best visual explanation of Bayes available
+- **[Bayes theorem, the geometry of changing beliefs](https://www.youtube.com/watch?v=HZGCoVF3YvM)** — 3Blue1Brown — a single video that draws Bayes' theorem as geometry
 - **[MIT 18.06 Linear Algebra](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)** — Gilbert Strang (MIT OpenCourseWare) — rigorous university reference; work through lectures 1–10
 
 ---
