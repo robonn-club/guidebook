@@ -1,8 +1,7 @@
 # Mobile Robotics Guidebook
 
 Learn mobile robotics by doing it: hands-on lessons, runnable examples and a guided path through
-courses and books, from probability to SLAM. Written by students of [Robonn](https://robonn.de), the
-robotics club at Universität Bonn.
+courses and books, from probability to SLAM. Written by members of [Robonn](https://robonn.de).
 
 ## [Open the guidebook →](https://robonn-club.github.io/guidebook/)
 

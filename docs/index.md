@@ -1,7 +1,7 @@
 # Mobile Robotics Guidebook
 
 The probabilistic and algorithmic foundations of mobile robotics, as Universität Bonn teaches them at graduate level, explained so that anyone can follow.
-Maintained by [Robonn](https://robonn.de), the Robotics Club at Universität Bonn.
+Maintained by [Robonn](https://robonn.de).
 
 [New here? Start Here](start-here/index.md){ .md-button .md-button--primary }
 [Browse the curriculum](courses/README.md){ .md-button }

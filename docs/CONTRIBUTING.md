@@ -1,6 +1,6 @@
 # Contributing to the Mobile Robotics Guidebook
 
-[Robonn](https://robonn.de), the Robotics Club at Universität Bonn, maintains this guidebook, and anyone may contribute, inside the university or outside it.
+[Robonn](https://robonn.de) maintains this guidebook, and anyone may contribute.
 
 ---
 
