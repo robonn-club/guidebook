@@ -27,6 +27,9 @@ __pycache__/
 # MkDocs build output + privacy-plugin asset cache
 site/
 
+# Generated notebooks (scripts/make_notebooks.py)
+build/
+
 # Build / misc
 *.log
 *.tmp

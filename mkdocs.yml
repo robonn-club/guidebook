@@ -123,6 +123,9 @@ nav:
       - "2 · The Kalman filter": start-here/2-kalman-filter.md
       - "3 · Localizing a real robot: the EKF": start-here/3-ekf-localization.md
       - "4 · The particle filter": start-here/4-particle-filter.md
+      - "5 · What's around me? Occupancy grids": start-here/5-occupancy-grid.md
+      - "6 · How do I get there? A* and pure pursuit": start-here/6-plan-and-follow.md
+      - Study group plan: start-here/study-group.md
   - Courses:
       - courses/README.md
       - Math & Probability: courses/1_math_and_probability/README.md

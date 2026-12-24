@@ -2,6 +2,8 @@
 
 > A robot cannot measure its pose, velocity or map directly. It estimates them, step after step, by fusing what its motion predicts with what its sensors observe.
 
+**Used in:** [Mobile robot](https://robonn-club.github.io/prototype-space/tracks/mobile/) · [Drone](https://robonn-club.github.io/prototype-space/tracks/drone/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M01 and MA-MORO-M02"
 
     Examined twice over, which makes this the highest-leverage page on the site for a first

@@ -2,6 +2,8 @@
 
 > From accelerometers and gyroscopes alone, a robot works out its position, velocity, and attitude: navigation that works anywhere, but drifts over time.
 
+**Used in:** [Drone](https://robonn-club.github.io/prototype-space/tracks/drone/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M02"
 
     Examined in **Trajectory Estimation** (`MA-MORO-M02`), 6 CP, 1st semester — the manual

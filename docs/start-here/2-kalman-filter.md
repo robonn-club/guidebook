@@ -4,7 +4,7 @@
 > robot. In this lesson you replace the list of probabilities with just two numbers, and the
 > Bayes filter turns into the Kalman filter, one of the most widely used estimators in engineering.
 
-!!! info "Lesson 2 of 4 · about 45 minutes"
+!!! info "Lesson 2 of 6 · about 45 minutes"
     **You need:** [Lesson 1](1-bayes-filter.md).<br>
     **You will be able to:** fuse a prediction with a measurement, explain the Kalman gain,
     and say when to trust a sensor and when to trust your own motion.
@@ -143,6 +143,8 @@ The simulation drives a hidden true robot and runs three estimators side by side
 python examples/kalman_filter_1d.py
 ```
 
+[Run in browser](https://robonn-club.github.io/guidebook/lab/notebooks/index.html?path=2-kalman-filter.ipynb){ .md-button }
+
 ```text
 One 100 m run            error (RMSE)
   odometry only           1.70 m
@@ -238,6 +240,28 @@ be *linear*, and a real robot that turns is not linear. That is the next lesson.
    $A = \begin{bmatrix}1 & \Delta t\\ 0 & 1\end{bmatrix}$ and $C = [1\ \ 0]$ (GPS measures
    position only). Use the matrix column of the table above. The velocity estimate appears
    even though nothing measures velocity directly.
+
+### Check your answer to Exercise 1
+
+Write one filter step that also works without a GPS reading in `examples/exercises/lesson_2.py`:
+
+```python title="examples/exercises/lesson_2.py"
+--8<-- "exercises/lesson_2.py:stub"
+```
+
+```bash
+python examples/exercises/check.py 2
+```
+
+??? success "Expected result and solution"
+
+    ```text
+    Correct! Std before the outage 0.62 m, after 20 steps without GPS 1.09 m, 20 steps later 0.62 m.
+    ```
+
+    ```python
+    --8<-- "exercises/solutions.py:lesson_2"
+    ```
 
 ## Go deeper
 

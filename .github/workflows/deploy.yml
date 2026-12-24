@@ -28,6 +28,11 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: mkdocs build --strict
+      # The "Run in browser" notebooks, generated from examples/
+      - run: |
+          pip install -r requirements-lab.txt
+          python scripts/make_notebooks.py
+          cd build && jupyter lite build --contents notebooks --output-dir ../site/lab --no-sourcemaps
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site/

@@ -9,6 +9,8 @@ https://www\.sciencedirect\.com/.*
 https://doi\.org/10\.1002/.*
 https://doi\.org/10\.1049/.*
 https://doi\.org/10\.1115/.*
+# IEEE answers automated checkers with 202 and an empty page.
+https://doi\.org/10\.1109/.*
 # YouTube serves a consent interstitial to datacenter IPs.
 https://www\.youtube\.com/.*
 # cppreference.com answers datacenter IPs with 403 and everyone else normally.

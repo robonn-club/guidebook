@@ -2,6 +2,8 @@
 
 > Simultaneous Localization and Mapping: the robot estimates its path and a map of its surroundings at once, knowing neither in advance.
 
+**Used in:** [Mobile robot](https://robonn-club.github.io/prototype-space/tracks/mobile/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M01 and MA-MORO-M05"
 
     You meet SLAM twice. `MA-MORO-M01` (9 CP, 1st semester) covers "basics of simultaneous
@@ -73,5 +75,5 @@
 
 - **[Probabilistic Robotics](https://mitpress.mit.edu/9780262201629/probabilistic-robotics/)** — Thrun, Burgard, Fox (2005) — Chapters 10–13: EKF-SLAM, FastSLAM 1.0 and 2.0, graph-based SLAM. The foundational derivations.
 - **[g2o: A General Framework for Graph Optimization](http://ais.informatik.uni-freiburg.de/publications/papers/kuemmerle11icra.pdf)** — Kümmerle et al. (2011) — short paper; explains the sparse solver structure behind graph SLAM back-ends.
-- **[Factor Graphs and GTSAM: A Hands-on Introduction](https://hdl.handle.net/1853/45226)** — Dellaert (2012) — free technical report; introduces the factor graph formulation of SLAM through small worked examples.
+- **[Factor Graphs and GTSAM: A Hands-on Introduction](https://github.com/borglab/gtsam/blob/develop/doc/gtsam.pdf)** — Dellaert (2012, updated 2022) — free technical report; introduces the factor graph formulation of SLAM through small worked examples. The GTSAM project hosts this version, updated for GTSAM 4.
 - **[Past, Present, and Future of Simultaneous Localization and Mapping](https://arxiv.org/abs/1606.05830)** — Cadena et al. (2016), IEEE T-RO — comprehensive survey of the field; good for understanding where any specific system fits.

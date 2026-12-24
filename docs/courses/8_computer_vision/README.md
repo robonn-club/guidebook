@@ -2,6 +2,8 @@
 
 > How a robot reads what its cameras see: first the geometry of the camera, then the objects, people, and scenes in front of it.
 
+**Used in:** [Field robot](https://robonn-club.github.io/prototype-space/tracks/field/) · [Robot arm](https://robonn-club.github.io/prototype-space/tracks/arm/) · [Software prototype](https://robonn-club.github.io/prototype-space/tracks/software/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M04"
 
     Examined in **Computer Vision** (`MA-MORO-M04`), 9 CP, 1st semester — one written exam
@@ -9,7 +11,7 @@
     allowed) and score at least 50% of the points.
 
     This is the same module as `MA-INF 2201` in the Computer Science M.Sc., taught by
-    Jürgen Gall — whose course page is linked below.
+    Jürgen Gall.
 
     *Sat this exam? [Tell us what it was actually like](https://github.com/robonn-club/guidebook/issues/new?template=exam-experience.yml) — that is the part no
     module manual can give you.*
@@ -66,7 +68,7 @@
 
 ## Videos
 
-- **[Computer Vision (MA-INF 2201) — course page](https://pages.iai.uni-bonn.de/gall_juergen/teaching/Lectures/cv21.html)** — Jürgen Gall (Uni Bonn) — slides and materials for the Bonn computer vision lecture; the local reference for this page
+- **[Photogrammetry I & II (2021/22)](https://www.ipb.uni-bonn.de/photo12-2021/)** — Cyrill Stachniss (Uni Bonn) — videos and slides, week by week, on cameras, features, calibration, epipolar geometry and bundle adjustment; a bachelor's course in Geodesy, not the exam lecture of the module above, but the Bonn material you can watch from home
 - **[CS231n: Deep Learning for Computer Vision](https://www.youtube.com/playlist?list=PLC1qU-LWwrF64f4QKQT-Vg5Wr4qEE1Zxk)** — Stanford (Spring 2017) — the standard deep learning for vision course; lectures by Fei-Fei Li, Justin Johnson, and Serena Yeung
 - **[Multiple View Geometry](https://www.youtube.com/playlist?list=PLTBdjV_4f-EJn6udZ34tht9EVIW7lbeo4)** — Daniel Cremers (TU München) — geometric vision; epipolar geometry, SfM, and dense reconstruction ([slides and exercises](https://vision.in.tum.de/teaching/online/mvg))
 - **[First Principles of Computer Vision](https://fpcv.cs.columbia.edu/)** — Shree Nayar (Columbia) — image formation, optics, and sensing from first principles; short, tightly-scoped videos

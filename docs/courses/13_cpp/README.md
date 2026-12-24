@@ -65,4 +65,6 @@
 - **[GTSAM tutorials](https://gtsam.org/tutorials/intro.html)** — the factor graph introduction, by the library's authors, builds graph-based SLAM up from small examples with code
 - **[cppreference.com](https://en.cppreference.com/)** — authoritative reference for the standard library
 - **[ROS2 C++ documentation](https://docs.ros.org/en/jazzy/index.html)** — the rclcpp tutorials; start from *Writing a simple publisher and subscriber*
+- **[SROS 2 lab](https://robonn-club.github.io/human-centered-robot-development/labs/ros2-sros2-lab/)** — Robonn — ROS 2 runs without security by default; this lab signs and encrypts the messages of two demo nodes in a container, tested on ROS 2 Lyrical
+- **[Secure ROS 2 communication](https://robonn-club.github.io/human-centered-robot-development/guides/robot-topics/#ros-2)** — Robonn — which node may read or send what, and how to test that the rules hold; read it before you connect a real robot
 - **Effective Modern C++** — Scott Meyers (2014), O'Reilly — items on smart pointers, move semantics, and lambdas are directly applicable

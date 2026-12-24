@@ -5,7 +5,7 @@
 > In this lesson you represent the belief with thousands of guesses instead of one Gaussian,
 > and the robot finds itself within a few seconds.
 
-!!! info "Lesson 4 of 4 · about 60 minutes"
+!!! info "Lesson 4 of 6 · about 60 minutes"
     **You need:** [Lesson 3](3-ekf-localization.md) (the same robot, motion model and sensor
     model).<br>
     **You will be able to:** implement Monte Carlo localization, explain resampling and
@@ -99,6 +99,8 @@ resampling throws some diversity away.
 ```bash
 python examples/particle_filter.py
 ```
+
+[Run in browser](https://robonn-club.github.io/guidebook/lab/notebooks/index.html?path=4-particle-filter.ipynb){ .md-button }
 
 ```text
 Global localization with 5,000 particles, unlabelled poles
@@ -233,6 +235,28 @@ been picked up and moved.
     more particles, resampling less often, and methods that track each cluster
     separately.
 
+### Check your answer to Exercise 1
+
+Write the step that adds random particles in `examples/exercises/lesson_4.py`:
+
+```python title="examples/exercises/lesson_4.py"
+--8<-- "exercises/lesson_4.py:stub"
+```
+
+```bash
+python examples/exercises/check.py 4
+```
+
+??? success "Expected result and solution"
+
+    ```text
+    Correct! 10 of 1,000 particles now watch for a kidnapped robot.
+    ```
+
+    ```python
+    --8<-- "exercises/solutions.py:lesson_4"
+    ```
+
 ## Go deeper
 
 - **Video:** [Particle Filter and Monte Carlo Localization](https://www.youtube.com/watch?v=MsYlueVDLI0)
@@ -255,7 +279,9 @@ been picked up and moved.
 
 ---
 
-## You finished the path
+## You can now answer "Where am I?"
 
 You have built the three filters behind most robot localization, and you know how to test
-them. Where to go from here is on the [Start Here](index.md#after-the-path) page.
+them. So far, the robot was given its map. Next, it draws its own.
+
+[Next: map the room :material-arrow-right:](5-occupancy-grid.md){ .md-button .md-button--primary }

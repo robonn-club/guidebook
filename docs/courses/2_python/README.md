@@ -2,6 +2,8 @@
 
 > Python is the prototyping language of robotics research — you implement an algorithm, verify it works, then hand it off to C++ if it needs to run in real-time.
 
+**Used in:** [Sensor rig](https://robonn-club.github.io/prototype-space/tracks/sensor/) · [Software prototype](https://robonn-club.github.io/prototype-space/tracks/software/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M03"
 
     Taught as **Python for Robotics and Computer Vision** (`MA-MORO-M03`), 6 CP, 1st
@@ -66,4 +68,6 @@
 - **[Matplotlib tutorials](https://matplotlib.org/stable/tutorials/index.html)** — the official tutorials; start with *Pyplot* then *Artist* if you need custom plots
 - **[ROS2 rclpy API](https://docs.ros2.org/latest/api/rclpy/)** — reference for all node, publisher, and subscriber calls
 - **[ROS2 documentation](https://docs.ros.org/en/jazzy/index.html)** — the tutorials are the fastest way from zero to a working node
+- **[SROS 2 lab](https://robonn-club.github.io/human-centered-robot-development/labs/ros2-sros2-lab/)** — Robonn — ROS 2 runs without security by default; this lab signs and encrypts the messages of two demo nodes in a container, tested on ROS 2 Lyrical
+- **[Secure ROS 2 communication](https://robonn-club.github.io/human-centered-robot-development/guides/robot-topics/#ros-2)** — Robonn — which node may read or send what, and how to test that the rules hold; read it before you connect a real robot
 - **[Python for Data Analysis](https://wesmckinney.com/book/)** — Wes McKinney — free online; chapters on NumPy and vectorization; ignore the pandas parts

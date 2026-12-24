@@ -3,8 +3,8 @@
 The topics follow the mathematics: each builds on the ones before it, and the *Requires* column names which. Skip any topic you already know.
 
 !!! tip "New to mobile robotics?"
-    Do the [Start Here](../start-here/index.md) path first. In four hands-on lessons you build
-    the filters at the heart of topics 4, 5 and 11, and this map makes more sense afterwards.
+    Do the [Start Here](../start-here/index.md) path first. In six hands-on lessons you build
+    the core of topics 4 to 7, and this map makes more sense afterwards.
 
 ## The "At Bonn" boxes
 
