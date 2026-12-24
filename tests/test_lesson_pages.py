@@ -1,6 +1,7 @@
 """The lesson pages quote program output and statistics. Check that they still match the code."""
 
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -8,6 +9,11 @@ import pytest
 
 import ekf_localization as ekf
 import kalman_filter_1d as kf
+from conftest import EXAMPLES
+
+sys.path.insert(0, str(EXAMPLES / "exercises"))
+import check as checker  # noqa: E402
+import solutions  # noqa: E402
 
 PAGES = Path(__file__).resolve().parents[1] / "docs/start-here"
 SCRIPT_FOR_PAGE = {
@@ -16,13 +22,24 @@ SCRIPT_FOR_PAGE = {
     "2-kalman-filter.md": "kalman_filter_1d.py",
     "3-ekf-localization.md": "ekf_localization.py",
     "4-particle-filter.md": "particle_filter.py",
+    "5-occupancy-grid.md": "occupancy_grid.py",
+    "6-plan-and-follow.md": "plan_and_follow.py",
 }
 
 
 @pytest.mark.parametrize("page, script", SCRIPT_FOR_PAGE.items())
-def test_quoted_output_matches_program(page, script, run_example):
-    output = {line.rstrip() for line in run_example(script).splitlines()}
-    blocks = re.findall(r"```text\n(.*?)```", (PAGES / page).read_text(), flags=re.S)
+def test_quoted_output_matches_program(page, script, run_example, capsys):
+    printed = run_example(script)
+    if page == "6-plan-and-follow.md":  # quick enough to check the quoted experiments too
+        printed += run_example(script, "--compare")
+    if page[0].isdigit():               # the result of the checked exercise
+        name, _ = checker.CHECKS[int(page[0])]
+        checker.check(int(page[0]), getattr(solutions, name))
+        printed += capsys.readouterr().out
+    output = {line.rstrip() for line in printed.splitlines()}
+    # A block inside a collapsed answer is indented as a whole; group 1 is that indentation.
+    blocks = [re.sub(f"^{indent}", "", text, flags=re.M) for indent, text in re.findall(
+        r"^( *)```text\n(.*?)^ *```", (PAGES / page).read_text(), flags=re.S | re.M)]
     assert blocks, f"{page} quotes no program output"
     for block in blocks:
         for line in block.splitlines():

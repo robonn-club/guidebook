@@ -23,7 +23,7 @@ cd guidebook
 
 ### 2. Pick a topic
 
-Check open issues for `help wanted` or `good first contribution` labels, or open a new issue to propose something before starting large additions.
+Check open issues for `help wanted` or `good first issue` labels, or open a new issue to propose something before starting large additions.
 
 ### 3. Write
 
@@ -96,6 +96,11 @@ The [Start Here](start-here/index.md) lessons show how to pair a page with code 
   tests check the hand-worked examples and the statistics quoted in the text. Results of exercises
   that require changing the code ("What we saw" boxes) are hand-run experiments: re-run them when
   you change the example they modify.
+- **One exercise per lesson has a check.** The stub is in `examples/exercises/lesson_<n>.py`, the check in
+  `check.py` and the answer in `solutions.py`. `tests/test_exercises.py` makes sure that the answer passes
+  and that typical mistakes get a hint.
+- **Notebooks are generated** from `examples/` by `scripts/make_notebooks.py`, which also explains how to build
+  the browser version. Register a new lesson in its `LESSONS` table, and never edit a notebook.
 - **Figures are generated**, never hand-edited: `pip install matplotlib && python scripts/make_figures.py`
   writes light and dark SVGs to `docs/start-here/assets/`. Show them with
   `![alt](assets/name-light.svg#only-light)` and `![alt](assets/name-dark.svg#only-dark)`.

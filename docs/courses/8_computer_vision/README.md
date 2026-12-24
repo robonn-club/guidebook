@@ -2,6 +2,8 @@
 
 > How a robot reads what its cameras see: first the geometry of the camera, then the objects, people, and scenes in front of it.
 
+**Used in:** [Field robot](https://robonn-club.github.io/prototype-space/tracks/field/) · [Robot arm](https://robonn-club.github.io/prototype-space/tracks/arm/) · [Software prototype](https://robonn-club.github.io/prototype-space/tracks/software/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M04"
 
     Examined in **Computer Vision** (`MA-MORO-M04`), 9 CP, 1st semester — one written exam

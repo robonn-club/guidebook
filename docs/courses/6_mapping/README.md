@@ -2,6 +2,8 @@
 
 > The robot builds a map of its surroundings from sensor data, assuming it knows where it was at every moment.
 
+**Used in:** [Mobile robot](https://robonn-club.github.io/prototype-space/tracks/mobile/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M01 and MA-MORO-M05"
 
     Split across two semesters. `MA-MORO-M01` (9 CP, 1st semester) covers "occupancy

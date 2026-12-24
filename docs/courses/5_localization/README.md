@@ -2,6 +2,8 @@
 
 > Given a map, where is the robot? — estimating pose from sensor data when the environment is already known.
 
+**Used in:** [Mobile robot](https://robonn-club.github.io/prototype-space/tracks/mobile/) · [Field robot](https://robonn-club.github.io/prototype-space/tracks/field/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M01"
 
     Examined in **Introduction to Mobile Robotics** (`MA-MORO-M01`), 9 CP, 1st semester —

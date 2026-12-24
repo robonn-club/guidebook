@@ -8,11 +8,12 @@ Maintained by [Robonn](https://robonn.de).
 
 ---
 
-<p style="font-size:1.5rem; font-weight:700; font-family:'Outfit',sans-serif; letter-spacing:-0.02em; margin:1.5rem 0 0.5rem 0;">Start Here: "Where am I?" in four lessons</p>
+<p style="font-size:1.5rem; font-weight:700; font-family:'Outfit',sans-serif; letter-spacing:-0.02em; margin:1.5rem 0 0.5rem 0;">Start Here: a robot that finds its way, in six lessons</p>
 
-Build the idea at the heart of mobile robotics: how a robot keeps track of where it is when
-wheels slip and sensors lie. Each lesson has an interactive demo or figures to study, a small
-calculation to do by hand, and a short tested Python program. You need no robotics background.
+Build the ideas at the heart of mobile robotics: how a robot keeps track of where it is when
+wheels slip and sensors lie, how it maps a room, and how it drives through it. Each lesson has an interactive demo or figures to study, a small
+calculation to do by hand, and a short tested Python program that also runs in your browser. You need no
+robotics background.
 
 <div class="grid cards" markdown>
 
@@ -49,6 +50,22 @@ calculation to do by hand, and a short tested Python program. You need no roboti
     Find the robot with no initial guess and landmarks that all look alike.
 
     [Start](start-here/4-particle-filter.md)
+
+-   **5 · Occupancy grids**
+
+    ---
+
+    Draw a map of two rooms from laser scans, and see what a wrong pose does to it.
+
+    [Start](start-here/5-occupancy-grid.md)
+
+-   **6 · Planning and control**
+
+    ---
+
+    Find the shortest way across that map with A\*, then steer the robot along it.
+
+    [Start](start-here/6-plan-and-follow.md)
 
 </div>
 

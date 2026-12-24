@@ -5,7 +5,7 @@
 > that tracks its position *and* heading to within about 10 cm, and learn how to tell
 > whether such a filter is working.
 
-!!! info "Lesson 3 of 4 · about 90 minutes"
+!!! info "Lesson 3 of 6 · about 90 minutes"
     **You need:** [Lesson 2](2-kalman-filter.md); matrix multiplication; what a derivative is.<br>
     **You will be able to:** linearize a motion and a sensor model, run an EKF, and test it
     with Jacobian checks and consistency statistics.
@@ -214,6 +214,8 @@ innovation $\nu = z - \hat z$. (Leave the 2 × 2 inverse to NumPy.)
 python examples/ekf_localization.py
 ```
 
+[Run in browser](https://robonn-club.github.io/guidebook/lab/notebooks/index.html?path=3-ekf-localization.ipynb){ .md-button }
+
 It first prints the worked example above, then drives one lap of a 10 m circle:
 
 ```text
@@ -337,6 +339,28 @@ Remove them and the robot faces a belief that is not a single blob at all. That'
     about 2.1 to 2.5. A lap has 269 readings, so the standard error of that mean is about
     $\sqrt{2 \cdot 2 / 269} \approx 0.12$ and the rise is real, but you have to know to look.
     An overconfident filter can look perfectly healthy until the poles disappear.
+
+### Check your answer to Exercise 3
+
+Write the bearing-only Jacobian in `examples/exercises/lesson_3.py`:
+
+```python title="examples/exercises/lesson_3.py"
+--8<-- "exercises/lesson_3.py:stub"
+```
+
+```bash
+python examples/exercises/check.py 3
+```
+
+??? success "Expected result and solution"
+
+    ```text
+    Correct! Your Jacobian matches the numerical one at 20 random poses.
+    ```
+
+    ```python
+    --8<-- "exercises/solutions.py:lesson_3"
+    ```
 
 ## Go deeper
 

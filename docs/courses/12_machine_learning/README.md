@@ -2,6 +2,8 @@
 
 > Methods that let a robot learn from data, from Bayesian regression to deep neural networks for perception and control.
 
+**Used in:** [Field robot](https://robonn-club.github.io/prototype-space/tracks/field/) · [Robot arm](https://robonn-club.github.io/prototype-space/tracks/arm/) · [Legged robot](https://robonn-club.github.io/prototype-space/tracks/legged/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M06"
 
     Examined in **Machine Learning for Robotics and Computer Vision** (`MA-MORO-M06`), 6 CP,

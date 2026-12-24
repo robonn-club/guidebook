@@ -2,6 +2,8 @@
 
 > How a mobile robot moves through the world — from kinematic models and reactive controllers to global path planners.
 
+**Used in:** [Mobile robot](https://robonn-club.github.io/prototype-space/tracks/mobile/) · [Drone](https://robonn-club.github.io/prototype-space/tracks/drone/) · [Legged robot](https://robonn-club.github.io/prototype-space/tracks/legged/) — build tracks in Prototype Space.
+
 !!! info "At Bonn — MA-MORO-M01"
 
     Examined in **Introduction to Mobile Robotics** (`MA-MORO-M01`), 9 CP, 1st semester.

@@ -1,7 +1,7 @@
 # Start Here
 
 > New to mobile robotics? This path takes you from zero to a working robot localization
-> system in four lessons. Each lesson has an interactive demo or a figure you can study, a small calculation you
+> system in four lessons. Two more teach it to map a room and drive through it. Each lesson has an interactive demo or a figure you can study, a small calculation you
 > do by hand, and a short Python program you can run and change.
 
 ---
@@ -13,9 +13,9 @@ answering three questions while it moves:
 
 | Question | Name of the problem | Where it is covered |
 |---|---|---|
-| **Where am I?** | Localization | This path, then [Localization](../courses/5_localization/README.md) |
-| **What does the world around me look like?** | Mapping | [Mapping](../courses/6_mapping/README.md), [SLAM](../courses/7_slam/README.md) |
-| **How do I get where I want to go?** | Planning and control | [Control & Planning](../courses/11_control_and_planning/README.md) |
+| **Where am I?** | Localization | Lessons 1–4, then [Localization](../courses/5_localization/README.md) |
+| **What does the world around me look like?** | Mapping | [Lesson 5](5-occupancy-grid.md), then [Mapping](../courses/6_mapping/README.md) and [SLAM](../courses/7_slam/README.md) |
+| **How do I get where I want to go?** | Planning and control | [Lesson 6](6-plan-and-follow.md), then [Control & Planning](../courses/11_control_and_planning/README.md) |
 
 The robot can answer none of them with certainty. Wheels slip, so the robot never moves exactly
 as commanded. Sensors are noisy, sometimes wrong, and never see everything. Mobile robotics
@@ -53,9 +53,17 @@ everywhere.
 | 2 | [The Kalman filter](2-kalman-filter.md) | A mower that fuses wheel odometry with GPS | Gaussians, Kalman gain | 45 min |
 | 3 | [Localizing a real robot: the EKF](3-ekf-localization.md) | A 2D robot that localizes from range-bearing readings of known landmarks | Nonlinear models, Jacobians, filter consistency | 90 min |
 | 4 | [The particle filter](4-particle-filter.md) | Localization with no initial guess and landmarks that all look alike | Sampling, resampling, multimodal beliefs | 60 min |
+| 5 | [What's around me? Occupancy grids](5-occupancy-grid.md) | A map of two rooms, drawn from laser scans | Log-odds, inverse sensor model | 60 min |
+| 6 | [How do I get there? A\* and pure pursuit](6-plan-and-follow.md) | A robot that plans a path on its own map and drives it | Heuristic search, inflation, path following | 75 min |
 
-Lessons 1 and 2 have demos that run in your browser, so you can start without installing
-anything.
+You can start without installing anything. Lessons 1 and 2 have demos on the page, and every
+lesson has a **Run in browser** button that opens its program as a notebook.
+
+!!! note "What the button loads"
+    The notebook runs Python inside your browser, and your code stays there. The first start takes up
+    to a minute, because your browser downloads Python from the public servers jsDelivr and PyPI.
+
+Learning with friends? The [study group plan](study-group.md) spreads the path over six weeks.
 
 ## What you need
 
@@ -66,7 +74,7 @@ anything.
   and each line that does something unusual has a comment.
 - **Robotics:** none.
 
-## Set up (10 minutes)
+## Set up on your computer (10 minutes)
 
 You need Python 3.10 or newer and Git.
 
@@ -116,19 +124,20 @@ robot                   ^
 - **Predict, then run.** Before running an example, guess what it will print. When you are
   wrong, you have found something worth understanding.
 - **Answer the "Check yourself" questions** at the end of each lesson before moving on.
+- **Solve the checked exercise.** One exercise per lesson has a program that tells you whether your
+  answer is right, and gives a hint if it is not.
 - **Break things on purpose.** Each lesson lists the mistakes people typically make.
   Make them deliberately and watch what happens.
 
 ## After the path
 
-You will have implemented the three workhorse filters of mobile robotics. Good next steps:
+You will have built the three workhorse filters of mobile robotics, a mapper and a planner. Good next steps:
 
+- [SLAM](../courses/7_slam/README.md): localization and mapping at the same time, the problem that Lesson 5 ends with.
 - [Sensor & Motion Models](../courses/3_sensor_motion_models/README.md): where the
   $p(z \mid x)$ and $p(x_t \mid u_t, x_{t-1})$ you used come from for real sensors.
-- [Mapping](../courses/6_mapping/README.md): occupancy grids run a tiny Bayes filter
-  (Lesson 1) in every cell of a map.
-- [SLAM](../courses/7_slam/README.md): localization and mapping at the same time.
-- [Control & Planning](../courses/11_control_and_planning/README.md): using the estimate
-  to decide where to go.
+- [Control & Planning](../courses/11_control_and_planning/README.md): robots that cannot turn on the spot, moving
+  obstacles and better controllers.
+- [Prototype Space](https://robonn-club.github.io/prototype-space/): from a robot idea to a first build.
 
 [Start Lesson 1 :material-arrow-right:](1-bayes-filter.md){ .md-button .md-button--primary }

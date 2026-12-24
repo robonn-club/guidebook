@@ -6,8 +6,8 @@ courses and books, from probability to SLAM. Written by members of [Robonn](http
 ## [Open the guidebook →](https://robonn-club.github.io/guidebook/)
 
 New to the field? **[Start Here](https://robonn-club.github.io/guidebook/start-here/)** takes you in
-four lessons from a robot in a hallway to particle-filter localization. Each lesson runs as a short
-Python program:
+six lessons from a robot in a hallway to one that maps two rooms and drives through them. Each lesson
+runs in your browser or as a short Python program:
 
 ```bash
 pip install -r examples/requirements.txt

@@ -128,3 +128,10 @@ article h2 {
 @media (prefers-reduced-motion: reduce) {
   .demo-bar { transition: none; }
 }
+
+/* ── Formulas on phones ─────────────────────────────────────────── */
+/* Below 1220px the theme sizes a formula's container to its content, while the SVG
+   may be at most as wide as that container: both collapse to 1px. Wide formulas scroll. */
+.md-typeset div.arithmatex svg {
+  max-width: none;
+}

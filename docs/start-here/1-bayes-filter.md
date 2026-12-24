@@ -5,7 +5,7 @@
 > its position, and you will understand the idea behind almost every robot localization
 > system.
 
-!!! info "Lesson 1 of 4 · about 45 minutes"
+!!! info "Lesson 1 of 6 · about 45 minutes"
     **You need:** basic Python. No probability background: the lesson introduces it as you go.<br>
     **You will be able to:** represent what a robot believes as probabilities, update that
     belief from motion and sensor readings, and say how sure the robot should be.
@@ -180,6 +180,8 @@ The simulation hides a "true" robot from the filter and feeds it readings:
 python examples/bayes_filter_1d.py
 ```
 
+[Run in browser](https://robonn-club.github.io/guidebook/lab/notebooks/index.html?path=1-bayes-filter.ipynb){ .md-button }
+
 Each step prints the belief as a row of bars (one per cell, tallest = most likely) and marks
 the true robot with `^`. Here are some of the steps it prints:
 
@@ -281,6 +283,28 @@ Step by step:
    *(Hint: think about the smallest probability any cell can have.)*
 4. **Two sensors:** add a second sensor that is right 70 % of the time and call `update` once
    for each reading. Compare how fast the robot localizes.
+
+### Check your answer to Exercise 4
+
+Write the two-sensor update in `examples/exercises/lesson_1.py`:
+
+```python title="examples/exercises/lesson_1.py"
+--8<-- "exercises/lesson_1.py:stub"
+```
+
+```bash
+python examples/exercises/check.py 1
+```
+
+??? success "Expected result and solution"
+
+    ```text
+    Correct! Two readings are two corrections, and their order does not matter.
+    ```
+
+    ```python
+    --8<-- "exercises/solutions.py:lesson_1"
+    ```
 
 ## Go deeper
 

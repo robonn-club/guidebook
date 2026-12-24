@@ -14,13 +14,16 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
+from matplotlib.colors import LinearSegmentedColormap, to_rgba  # noqa: E402
 from matplotlib.patches import Ellipse  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "examples"))
 import ekf_localization as ekf  # noqa: E402
 import kalman_filter_1d as kf  # noqa: E402
+import occupancy_grid as og  # noqa: E402
 import particle_filter as pf  # noqa: E402
+import plan_and_follow as pp  # noqa: E402
 
 ASSETS = ROOT / "docs/start-here/assets"
 EKF_SEED = 9   # a typical run: error inside the 2-sigma band ~95 % of the time
@@ -222,6 +225,112 @@ def pf_snapshots_figure(theme):
     save(fig, "pf_snapshots", theme)
 
 
+# ------------------------------------------------------------------ Lesson 5
+
+def room_axes(ax, title, c):
+    ax.set_title(title, fontsize=9.5, color=c["ink"])
+    ax.set_aspect("equal")
+    ax.grid(False)
+    ax.set_xlim(0, og.ROOM.shape[1] * og.CELL)
+    ax.set_ylim(0, og.ROOM.shape[0] * og.CELL)
+
+
+def og_maps_figure(theme):
+    """The map after one scan, after the whole drive, and with drifting poses."""
+    c = style(theme)
+    poses = og.tour()
+    first = og.build_map(poses[:1], poses[:1], np.random.default_rng(0))
+    full = og.build_map(poses, poses, np.random.default_rng(0))
+    rng = np.random.default_rng(0)
+    believed = og.drifting(poses, rng)
+    drifted = og.build_map(poses, believed, rng)
+
+    free = to_rgba(c["blue"], 0.12)  # unknown stays in the page's background colour
+    cmap = LinearSegmentedColormap.from_list("map", [free, to_rgba(c["grid"], 0.0), c["ink"]])
+    extent = (0, og.ROOM.shape[1] * og.CELL, 0, og.ROOM.shape[0] * og.CELL)
+    fig, axes = plt.subplots(3, 1, figsize=(6.4, 10))
+    for ax, title, grid, track in (
+            (axes[0], "After one scan", first, poses[:1]),
+            (axes[1], f"After {len(poses)} scans with known poses", full, poses),
+            (axes[2], "The same scans, drawn from poses that drift", drifted, believed)):
+        ax.imshow(np.sign(grid), cmap=cmap, vmin=-1, vmax=1, origin="lower", extent=extent,
+                  interpolation="none")
+        ax.plot(track[:, 0], track[:, 1], "-o", ms=3, lw=1.2, color=c["orange"])
+        room_axes(ax, title, c)
+        ax.set_ylabel("y [m]")
+    axes[2].set_xlabel("x [m]")
+    axes[0].plot([], [], "s", ms=8, color=c["ink"], label="occupied")
+    axes[0].plot([], [], "s", ms=8, mfc=free, mec=c["blue"], mew=0.6, label="free")
+    axes[0].plot([], [], "s", ms=8, mfc="none", mec=c["muted"], mew=0.6, label="unknown")
+    axes[0].plot([], [], "-o", ms=3, color=c["orange"], label="where the robot thinks it scans")
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=4,
+               bbox_to_anchor=(0.5, -0.03), fontsize=9, columnspacing=1.2)
+    fig.tight_layout()
+    save(fig, "og_maps", theme)
+
+
+# ------------------------------------------------------------------ Lesson 6
+
+def lesson_6_map():
+    poses = og.tour()
+    return og.build_map(poses, poses, np.random.default_rng(0))
+
+
+def show_room(ax, blocked, c):
+    extent = (0, og.ROOM.shape[1] * og.CELL, 0, og.ROOM.shape[0] * og.CELL)
+    layer = np.zeros((*og.ROOM.shape, 4))
+    layer[blocked] = to_rgba(c["muted"], 0.3)
+    layer[og.ROOM] = to_rgba(c["ink"])
+    ax.imshow(layer, origin="lower", extent=extent, interpolation="none")
+
+
+def start_and_goal(ax, c):
+    for name, point, offset in (("start", pp.START, 9), ("goal", pp.GOAL, -17)):
+        ax.plot(*point, "o", ms=9, mfc=c["orange"], mec=c["ink"], mew=1, zorder=5)
+        ax.annotate(name, point, xytext=(0, offset), textcoords="offset points",
+                    ha="center", color=c["ink"], fontsize=9)
+
+
+def astar_search_figure(theme):
+    """Cells expanded without a heuristic and with the straight-line heuristic."""
+    c = style(theme)
+    grid = lesson_6_map()
+    fig, axes = plt.subplots(2, 1, figsize=(6.4, 6.9), sharex=True)
+    for ax, name, h in ((axes[0], "No heuristic (Dijkstra)", lambda a, b: 0.0),
+                        (axes[1], "Straight-line heuristic (A*)", pp.straight_line)):
+        path, expanded, blocked = pp.plan(grid, heuristic=h)
+        show_room(ax, blocked, c)
+        seen = (np.array(sorted(expanded)) + 0.5) * og.CELL
+        ax.plot(seen[:, 0], seen[:, 1], "s", ms=5, color=c["blue"], alpha=0.35, mec="none")
+        ax.plot(path[:, 0], path[:, 1], color=c["orange"])
+        start_and_goal(ax, c)
+        room_axes(ax, f"{name}: {len(expanded)} cells expanded", c)
+        ax.set_ylabel("y [m]")
+    axes[1].set_xlabel("x [m]")
+    fig.tight_layout()
+    save(fig, "astar_search", theme)
+
+
+def pursuit_figure(theme):
+    """The same path driven with three look-ahead distances."""
+    c = style(theme)
+    path, _, blocked = pp.plan(lesson_6_map())
+    fig, axes = plt.subplots(3, 1, figsize=(6.4, 10), sharex=True)
+    for ax, lookahead, what in zip(axes, (0.1, 0.5, 2.0), ("nervous", "smooth", "cuts corners")):
+        track = pp.drive(path, lookahead)
+        show_room(ax, blocked, c)
+        ax.plot(path[:, 0], path[:, 1], color=c["orange"], ls=(0, (4, 3)), lw=1.6, label="planned path")
+        ax.plot(track[:, 0], track[:, 1], color=c["blue"], label="driven track")
+        start_and_goal(ax, c)
+        room_axes(ax, f"Look-ahead {lookahead} m: {what}", c)
+        ax.set_ylabel("y [m]")
+    axes[2].set_xlabel("x [m]")
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=2,
+               bbox_to_anchor=(0.5, -0.03), fontsize=9)
+    fig.tight_layout()
+    save(fig, "pursuit_lookahead", theme)
+
+
 def main():
     ASSETS.mkdir(parents=True, exist_ok=True)
     run = ekf.simulate(seed=EKF_SEED)
@@ -231,6 +340,9 @@ def main():
         ekf_trajectory_figure(theme, run)
         ekf_consistency_figure(theme, run)
         pf_snapshots_figure(theme)
+        og_maps_figure(theme)
+        astar_search_figure(theme)
+        pursuit_figure(theme)
     print(f"Figures written to {ASSETS.relative_to(ROOT)}")
 
 
