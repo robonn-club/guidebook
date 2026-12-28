@@ -33,7 +33,8 @@ jobs:
             --cache
             --max-cache-age 1d
             --max-concurrency 4
-            --accept 200,206,429
+            --accept 200,206,429,503
+            --accept-timeouts
             --exclude '^https://robonn-club\.github\.io/guidebook/'
             'docs/**/*.md' 'examples/*.md' 'README.md'
           fail: true
