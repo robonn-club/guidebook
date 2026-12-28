@@ -2,7 +2,8 @@ name: Weekly Link Check
 
 # This guidebook is a directory of links, so link rot is the main failure mode.
 # Runs weekly and keeps one issue open while something is dead: updated each
-# week, closed once every link works again.
+# week, closed once every link works again. A busy server (503) or a slow one is
+# not a dead link: both change from week to week, so neither opens the issue.
 on:
   schedule:
     - cron: '0 6 * * 1'
@@ -23,7 +24,8 @@ jobs:
           args: >-
             --no-progress
             --max-concurrency 4
-            --accept 200,206,429
+            --accept 200,206,429,503
+            --accept-timeouts
             'docs/**/*.md' 'examples/*.md' 'README.md'
           fail: false
       - name: Find the open link report

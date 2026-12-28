@@ -60,7 +60,7 @@
 
 ## Book / Article Resources
 
-- **[Eigen documentation](https://eigen.tuxfamily.org/dox/)** — the module guide and the *Getting Started* page; the API docs are comprehensive
+- **[Eigen documentation](https://libeigen.gitlab.io/eigen/docs-5.0/)** — the module guide and the *Getting Started* page; the API docs are comprehensive
 - **[g2o — A General Framework for Graph Optimization](https://github.com/RainerKuemmerle/g2o)** — read [the paper](http://ais.informatik.uni-freiburg.de/publications/papers/kuemmerle11icra.pdf) (Kümmerle et al., 2011) before diving into the code
 - **[GTSAM tutorials](https://gtsam.org/tutorials/intro.html)** — the factor graph introduction, by the library's authors, builds graph-based SLAM up from small examples with code
 - **[cppreference.com](https://en.cppreference.com/)** — authoritative reference for the standard library
